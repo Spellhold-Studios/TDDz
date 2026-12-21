@@ -1,8 +1,8 @@
-@0    = ~Witaj przybyszu. Czy mogê ci w czymœ pomóc? A mo¿e potrzebujesz jakichœ towarów?~
-@1    = ~Przybywamy w poszukiwaniu cz³owieka nazwiskiem Alagar. Czy wiesz gdzie mo¿emy go znaleŸæ?~
-@2    = ~Witaj, przyjacielu... Przybywamy w poszukiwaniu liœcia Dalelotusa, œpiesz¹c na ratunek umieraj¹cemu ch³opcu. Czy czasem nie masz tego liœcia?~
-@3    = ~Rozmawiasz z nim. Nazywam siê Alagar, sprzedawca rzadkich zió³ i przypraw.~
-@4    = ~Tak, lecz to nie tanizna... Cena rynkowa wynosi 500 sztuk z³ota. Ale... no, ale podejrzewam ¿e ¿ycie ch³opca wisi ju¿ na w³osku, dlatego udzielê ci rabatu. 499 sztuk z³ota za liœæ Dalelotusa.~
-@5    = ~Œwietnie. Proszê, oto pieni¹dze... A teraz muszê ju¿ iœæ.~
-@6    = ~To oburzaj¹ca cena za jeden zwyk³y liœæ! Tyle nie zap³acê.~
-@7    = ~Jak chcesz. 499 sztuk z³ota, taniej nie da rady. Albo tak albo nie. Ca³y czas tu bêdê, gdybyœ przypadkiem zmieni³ zdanie.~ ~Jak chcesz. 499 sztuk z³ota, taniej nie da rady. Albo tak albo nie. Ca³y czas tu bêdê, gdybyœ przypadkiem zmieni³a zdanie.~
+@0  = ~Witaj, nieznajomy. W czym mogê ci pomóc? A mo¿e interesuj¹ ciê jakieœ towary?~ ~Witaj, nieznajoma. W czym mogê ci pomóc? A mo¿e interesuj¹ ciê jakieœ towary?~
+@1  = ~Szukamy cz³owieka imieniem Alagar. Czy wiesz, gdzie mo¿emy go znaleŸæ?~
+@2  = ~Witaj, przyjacielu... Szukamy liœcia dolinnego lotosu, by ratowaæ umieraj¹cego ch³opca. Masz mo¿e taki?~
+@3  = ~W³aœnie z nim rozmawiasz. Nazywam siê Alagar, handlarz rzadkimi zio³ami i przyprawami.~
+@4  = ~Mam, ale tanio nie bêdzie... Rynkowa cena to piêæset sztuk z³ota. Ale... có¿, skoro ¿ycie ch³opca wisi na w³osku, mogê nieco zejœæ z ceny. Czterysta dziewiêædziesi¹t dziewiêæ sztuk z³ota za liœæ dolinnego lotosu.~
+@5  = ~Niech bêdzie. Proszê, oto pieni¹dze... Muszê siê spieszyæ.~
+@6  = ~To skandaliczna cena za jeden zwyk³y liœæ! Nie zap³acê tyle.~
+@7  = ~Twój wybór. Czterysta dziewiêædziesi¹t dziewiêæ sztuk z³ota, i ani jednej mniej. Bierzesz albo nie. Bêdê tu, gdybyœ przypadkiem zmieni³ zdanie.~ ~Twój wybór. Czterysta dziewiêædziesi¹t dziewiêæ sztuk z³ota, i ani jednej mniej. Bierzesz albo nie. Bêdê tu, gdybyœ przypadkiem zmieni³a zdanie.~

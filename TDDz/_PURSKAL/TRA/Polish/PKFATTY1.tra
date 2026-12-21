@@ -1,8 +1,8 @@
-@0    = ~Witaj, przyjacielu. Czegoœ ci potrzeba?~ ~Witaj, przyjació³ko. Czegoœ ci potrzeba?~
-@1    = ~Poznajê tylko wioskê i lokalne nastroje.~
-@2    = ~Chcê wiedzieæ, gdzie znajdê przywódcê wioski. Chcia³bym z nim porozmawiaæ zanim ruszê dalej.~ ~Chcê wiedzieæ, gdzie znajdê przywódcê wioski. Chcia³abym z nim porozmawiaæ zanim ruszê dalej.~
-@3    = ~No, to nie jest coœ, co siê spotyka codziennie. Jestem Branthorl, tam jest moj¹ ¿ona, Faith, a to mój ch³opak, Nielias. Mo¿esz tu zostaæ, ale, jak widzisz, nasze ¿ycie bardzo siê ró¿ni od tego co oferuje Athkatla.~
-@4    = ~W takim razie chcesz siê widzieæ z Thorknarem. On jest przywódc¹ górników tutaj, i jak wiêkszoœæ, jest pó³orkiem. Znajdziesz go bez w¹tpienia w Hallu G³ównym. W drodze niech ciê nie przestrasz¹ szkielety... to tylko zwierzêta upolowane dla skór. Nie chcemy byœ myœla³ o nas jak o barbarzyñcach...~
-@5    = ~Dziêkujê ci. Pójdê siê z nim teraz zobaczyæ.~
-@6    = ~Móg³byœ mi opowiedzieæ o sobie i tych, którzy tu ¿yj¹?~
-@7    = ~Wystarczy. ¯egnaj.~
+@0  = ~Witaj, przyjacielu. Potrzebujesz czegoœ?~ ~Witaj, przyjació³ko. Potrzebujesz czegoœ?~
+@1  = ~Poznajê tylko wioskê i lokalny koloryt.~
+@2  = ~Chcê wiedzieæ, gdzie znajdê przywódcê wioski. Chcia³bym z nim porozmawiaæ, nim ruszê dalej.~ ~Chcê wiedzieæ, gdzie znajdê przywódcê wioski. Chcia³abym z nim porozmawiaæ, nim ruszê dalej.~
+@3  = ~Có¿, nieczêsto widuje siê tu coœ takiego. Jestem Branthor, to moja ¿ona, Wiera, a to mój syn, Nielias. Mo¿esz siê u nas zatrzymaæ, choæ – jak widzisz – nasze ¿ycie bardzo ró¿ni siê od tego, do jakiego przywykli mieszkañcy Athkatli.~
+@4  = ~W takim razie powinieneœ poszukaæ Thorknara. To przywódca tutejszych górników, i – jak wiêkszoœæ z nich – jest pó³orkiem. Znajdziesz go w g³ównej sali. A, i nie przejmuj siê szkieletami, które mo¿esz napotkaæ po drodze... to tylko zwierzêta, z których zdjêto skóry. Nie chcia³bym, byœ wzi¹³ nas za jakichœ barbarzyñców...~ ~W takim razie powinnaœ poszukaæ Thorknara. To przywódca tutejszych górników, i – jak wiêkszoœæ z nich – jest pó³orkiem. Znajdziesz go w g³ównej sali. A, i nie przejmuj siê szkieletami, które mo¿esz napotkaæ po drodze... to tylko zwierzêta, z których zdjêto skóry. Nie chcia³bym, byœ wziê³a nas za jakichœ barbarzyñców...~
+@5  = ~Dziêkujê. Pójdê siê z nim spotkaæ.~
+@6  = ~Czy móg³byœ opowiedzieæ coœ o sobie i pozosta³ych mieszkañcach?~
+@7  = ~Wystarczy. ¯egnaj.~

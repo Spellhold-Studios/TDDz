@@ -1,11 +1,10 @@
-@0    = ~Witaj, nieznajomy. Strumpet Kosteczka z tej strony. Mogê jakoœ pomóc? Mo¿e jakiœ przedmiocik zwróci³by wasz¹ uwagê?~ ~Witaj, nieznajoma. Strumpet Kosteczka z tej strony. Mogê jakoœ pomóc? Mo¿e jakiœ przedmiocik zwróci³by wasz¹ uwagê?~
-@1    = ~Czym ty siê w³aœciwie zajmujesz?~
-@2    = ~Nie, myœlê, ¿e zobaczyliœmy ju¿ dosyæ.~
-@3    = ~Jasne! Wybaczcie. Sprzedajê tu magiczne zwoje; niewiele co prawda, ale niektóre ogromnej wartoœci. Chcecie przynajmniej popatrzeæ?~
-@4    = ~Mo¿e póŸniej, gnomie.~
-@5    = ~Sprawdzê najpierw, czy nie znajdê czegoœ tañszego.~
-@6    = ~OdejdŸ i daj mi poszperaæ.~
-@7    = ~Z powrotem, jak widzê. Zmieniliœcie zdanie na temat zakupów?~
-@8    = ~Tak, zobaczê co te¿ tam masz.~
-@9    = ~Ehm... uhh... nie, musia³em pomyliæ sklepy.~ ~Ehm... uhh... nie, musia³am pomyliæ sklepy.~
-
+@0  = ~Witaj, nieznajomy. Jestem Ladacznik Œmiesznokoœæ. W czym mogê pomóc? Mo¿e jakiœ przedmiot wpadnie ci w oko?~ ~Witaj, nieznajoma. Jestem Ladacznik Œmiesznokoœæ. W czym mogê pomóc? Mo¿e jakiœ przedmiot wpadnie ci w oko?~
+@1  = ~Czym siê w³aœciwie zajmujesz?~
+@2  = ~Nie, chyba doœæ ju¿ widzia³em.~ ~Nie, chyba doœæ ju¿ widzia³am.~
+@3  = ~Och, wybacz! Sprzedajê tu magiczne zwoje – niewiele co prawda, ale niektóre ogromnej wartoœci. Zechcesz przynajmniej rzuciæ okiem?~
+@4  = ~Mo¿e póŸniej, gnomie.~
+@5  = ~Najpierw sprawdzê, czy nie znajdê czegoœ taniej.~
+@6  = ~Przesuñ siê i daj mi poszperaæ.~
+@7  = ~Widzê, ¿e powracasz. Zmieni³eœ zdanie na temat zakupów?~ ~Widzê, ¿e powracasz. Zmieni³aœ zdanie na temat zakupów?~
+@8  = ~Tak, rzucê okiem na to, co masz.~
+@9  = ~Och... eee... nie, musia³em pomyliæ sklepy.~ ~Och... eee... nie, musia³am pomyliæ sklepy.~

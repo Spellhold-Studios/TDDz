@@ -1,7 +1,7 @@
-@0    = ~Hej, mo¿esz siê rozejrzeæ jeœli czujesz siê tu bezpiecznie.~
-@1    = ~Dziêki za propozycjê, ale sam sobie poradzê.~
-@2    = ~Czy insynuujesz mi ¿e sam siê nie obroniê?~ ~Czy insynuujesz mi ¿e sama siê nie obroniê?~
-@3    = ~Nie!... Nie, wybacz. Jesteœ... och... taki du¿y i silny, a ja nigdy bym nie œmia³... yy... kpiæ z ciebie.~ ~Nie!... Nie, wybacz. Jesteœ... och... taka du¿a i silna, a ja nigdy bym nie œmia³... yy... kpiæ z ciebie.~
-@4    = ~Tak lepiej. A teraz zejdŸ mi z oczu!~
-@5    = ~Jeœli jeszcze kiedyœ potraktujesz mnie tak protekcjonalnie, marny twój widok.~
-@6    = ~Wybacz! Litoœci... proszê nie zabijaj mnie!~
+@0  = ~Hej, mo¿esz zostaæ, jeœli uwa¿asz, ¿e tak bêdzie bezpieczniej.~
+@1  = ~Dziêki za propozycjê, sam sobie jednak poradzê.~ ~Dziêki za propozycjê, sama sobie jednak poradzê.~
+@2  = ~Sugerujesz, ¿e nie potrafiê o siebie zadbaæ?~
+@3  = ~Nie!... Nie, przepraszam. Wygl¹dasz na... och... du¿ego i silnego, a ja nigdy bym nie œmia³... yy... kpiæ z ciebie.~ ~Nie!... Nie, przepraszam. Wygl¹dasz na... och... du¿¹ i siln¹, a ja nigdy bym nie œmia³... yy... kpiæ z ciebie.~
+@4  = ~No, tak lepiej. A teraz znikaj mi z oczu!~
+@5  = ~Jeœli jeszcze raz spróbujesz mnie pouczaæ, nie do¿yjesz jutra.~
+@6  = ~Wybacz! Litoœci... proszê, nie zabijaj mnie!~
