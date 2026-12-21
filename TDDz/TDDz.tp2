@@ -104,6 +104,7 @@ COPY_EXISTING ~sahoty01.cre~ ~override/tzhoty01.cre~
 LAF HANDLE_AUDIO
   STR_VAR
     audio_path = ~TDD/ogg~ // the audio are from TDD
+    audio_path = EVAL ~TDDz/Translations/%LANGUAGE%/Ogg1~ // allows installing audio from here for every language own one
     oggdec_path = ~TDDz/tools/oggdec~ // the oggdec is from TDDz
 END
 
