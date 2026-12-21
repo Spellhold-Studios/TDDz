@@ -1,6 +1,6 @@
-@0    = ~Chcesz coœ z moich towarów, nieznajomy?~ ~Chcesz coœ z moich towarów, nieznajoma?~
-@1    = ~Taa, zobaczê co oferujesz.~
-@2    = ~Nie, szukam tylko informacji.~
-@3    = ~Czy ja wygl¹dam jak jakaœ biblioteka? Kupuj lub spadaj.~
-@4    = ~W porz¹dku. Wychodzê.~
-@5    = ~Dobra, dobra. Zobaczmy, co masz.~
+@0  = ~Chcesz coœ z moich towarów, nieznajomy?~ ~Chcesz coœ z moich towarów, nieznajoma?~
+@1  = ~Jasne, zobaczmy, co masz do zaoferowania.~
+@2  = ~Nie, chcê tylko informacji.~
+@3  = ~Wygl¹dam ci na bibliotekê? Kupuj lub spadaj.~
+@4  = ~Jasne. Ju¿ mnie tu nie ma.~
+@5  = ~Dobra, dobra. Zobaczmy, co masz.~
