@@ -1,45 +1,45 @@
-@0    = ~Witaj, podró¿niku. Chcesz abym umagiczni³ jakiœ przedmiot?~ ~Witaj, podró¿niczko. Chcesz abym umagiczni³ jakiœ przedmiot?~
-@1    = ~Tak... to jest, jeœli mam coœ co mo¿esz umagiczniæ.~
-@2    = ~Jak to wygl¹da?~
-@3    = ~Hmm... daj mi spojrzeæ... hm...er...~
-@4    = ~Biorê proste amulety i nadajê im specjalne w³aœciwoœci. Za odpowiedni¹ cenê, oczywiœcie. Muszê jakoœ zarabiaæ.~
-@5    = ~Interesuj¹ce, mo¿e wrócê póŸniej i zobaczê co mo¿esz jeszcze zrobiæ.~
-@6    = ~Mam coœ co mo¿esz umagiczniæ?~
-@7    = ~Nie, nie masz ¿adnych amuletów, których móg³bym u¿yæ. Jeœli jakieœ znajdziesz i bêdziesz chcia³ umagiczniæ, wróæ a ja zobaczê co da siê zrobiæ.~ ~Nie, nie masz ¿adnych amuletów, których móg³bym u¿yæ. Jeœli jakieœ znajdziesz i bêdziesz chcia³a umagiczniæ, wróæ a ja zobaczê co da siê zrobiæ.~
-@8    = ~Tak, masz tu prosty naszyjnik. Mogê go dla ciebie umagiczniæ, jeœli chcesz.~
-@9    = ~W jaki sposób nadajesz magiê?~
-@10   = ~Nie, zmieni³em zdanie. Nie chcê nic umagiczniaæ.~ ~Nie, zmieni³am zdanie. Nie chcê nic umagiczniaæ.~
-@11   = ~Jest wiele sposobów... Wymieniê je, byœ móg³ wybraæ.~ ~Jest wiele sposobów... Wymieniê je, byœ mog³a wybraæ.~
-@12   = ~Mogê wykonaæ.....
-Naszyjnik pocisków za 6000 sztuk z³ota.
-Amulet z zielonym kamieniem ochrony umys³u za 8000 sztuk z³ota.
-Amulet daj¹cy 5% odpornoœci na magiê za 7000 sztuk z³ota.
-Amulet daj¹cy 10% odpornoœci na magiê za 13000 sztuk z³ota.
-Amulet mocy z ochron¹ przed wyssaniem poziomów i 5% niewra¿liwoœci¹ na magiê za 23000 sztuk z³ota.
-Amulet ochrony przed trucizn¹ za 7000 sztuk z³ota.
-Amulet daj¹cy +3 do rzutów przeciwko broniom oddechu za 13000 sztuk z³ota.
-Amulet daj¹cy +5 do rzutów przeciwko polimorfii za 16000 sztuk z³ota.
-Amulet daj¹cy +2 do rzutów przeciwko zaklêciom za 14000 sztuk z³ota.~
-@13   = ~Ach, masz naszyjnik wysadzany kamieniami Zios. Mogê go u¿yæ.~
-@14   = ~Masz naszyjnik z nefrytami. Z pewnoœci¹ coœ z tego bêdzie.~
-@15   = ~Masz naszyjnik Agni Mani... œwietny jako baza wyjœciowa.~
-@16   = ~Naszyjnik z têczowym obsydianem. To wygl¹da obiecuj¹co...~
-@17   = ~Naszyjnik z muszelkami œwietnie siê nada.~
-@18   = ~Srebrny naszyjnik, eh? Nic szczególnego, ale wystarczy.~
-@19   = ~Masz z³oty naszyjnik. Idealny...~
-@20   = ~Masz per³owy naszyjnik... najpiêkniejszy i najbardziej u¿yteczny. Niech spojrzê...~
-@21   = ~Naszyjnik £za Laeral... Œwietna robota. Bêdzie cudownym punktem wyjœcia...~
-@22   = ~Masz amulet z krwawnikiem. Wyœmienicie.~
-@23   = ~Któryœ wpad³ ci w oko? Taki, na który ciê staæ, oczywiœcie. Hehehe... czarownicy zawsze mówi¹ mi, ¿e ceny s¹ zbyt wysokie, ale z pewnoœci¹ nie potrafi¹ ich wykonaæ tak jak ja.~
-@24   = ~Nie. Mo¿e wrócê póŸniej. Zostañ tutaj.~
-@25   = ~Chcia³bym naszyjnik pocisków.~ ~Chcia³abym naszyjnik pocisków.~
-@26   = ~Myœlê, ¿e najbardziej siê przyda Amulet z Zielonym Kamieniem.~
-@27   = ~Wpad³ mi w oko amulet z 5% odpornoœci¹ na magiê.~
-@28   = ~Wpad³ mi w oko amulet z 10% odpornoœci¹ na magiê.~
-@29   = ~Potrzebujê amuletu mocy.~
-@30   = ~Niez³y by³by amulet ochrony przed trucizn¹.~
-@31   = ~+3 do rzutów przeciwko zioniêciom bêdzie u¿yteczne.~
-@32   = ~+5 przeciwko polimorfii to dobre rozwi¹zanie.~
-@33   = ~Chcê amulet +2 przeciwko zaklêciom.~
-@34   = ~Przynieœ naszyjnik i pieni¹dze! Zostaniemy najlepszymi przyjació³mi!~
-@35   = ~Zrobi siê.~
+@0  = ~Witaj, podró¿niku. Chcesz, bym zaczarowa³ jakiœ przedmiot?~ ~Witaj, podró¿niczko. Chcesz, bym zaczarowa³ jakiœ przedmiot?~
+@1  = ~Tak... o ile w ogóle mam coœ, co mo¿na zaczarowaæ.~
+@2  = ~Czym dok³adnie siê zajmujesz?~
+@3  = ~Hmm... pozwól, ¿e rzucê okiem... hm...eee...~
+@4  = ~Biorê zwyk³e amulety i nadajê im specjalne w³aœciwoœci. Oczywiœcie za odpowiedni¹ op³at¹. Z czegoœ trzeba przecie¿ ¿yæ.~
+@5  = ~Interesuj¹ce. Mo¿e wrócê póŸniej, by sprawdziæ, co potrafisz zrobiæ.~
+@6  = ~Czy mam coœ, co móg³byœ zaczarowaæ?~
+@7  = ~Nie, nie masz ¿adnych amuletów, których móg³bym u¿yæ. Jeœli jakieœ znajdziesz i bêdziesz chcia³, bym je zaczarowa³, wróæ, a ja zobaczê, co da siê zrobiæ.~ ~Nie, nie masz ¿adnych amuletów, których móg³bym u¿yæ. Jeœli jakieœ znajdziesz i bêdziesz chcia³a, bym je zaczarowa³, wróæ, a ja zobaczê, co da siê zrobiæ.~
+@8  = ~Tak, masz tutaj zwyk³y naszyjnik. Mogê go dla ciebie zaczarowaæ, jeœli chcesz.~
+@9  = ~W jaki sposób?~
+@10 = ~Nie, zmieni³em zdanie. Nie chcê niczego zaczarowaæ.~ ~Nie, zmieni³am zdanie. Nie chcê niczego zaczarowaæ.~
+@11 = ~Jest kilka mo¿liwoœci... przestawiê ci dostêpne opcje.~
+@12 = ~Mogê wykonaæ...
+Naszyjnik pocisków, wielokrotnego u¿ytku, za szeœæ tysiêcy sztuk z³ota.
+Amulet z nefrytem, który chroni umys³, za osiem tysiêcy sztuk z³ota.
+Amulet odpornoœci na magiê, który zapewnia jej 5%, za siedem tysiêcy sztuk z³ota.
+Amulet odpornoœci na magiê, który zapewnia jej 10%, za trzynaœcie tysiêcy sztuk z³ota.
+Amulet mocy, który zapewnia ochronê przed wyssaniem poziomów i 5% odpornoœci na magiê, za dwadzieœcia trzy tysi¹ce sztuk z³ota.
+Amulet ochrony przed trucizn¹ za siedem tysiêcy sztuk z³ota.
+Amulet ochrony ¿ycia, który zapewnia +3 do rzutów obronnych przeciw œmierci, za trzynaœcie tysiêcy sztuk z³ota.
+Amulet stabilnoœci kszta³tu, który zapewnia +5 do rzutów obronnych przeciw polimorfii, za szesnaœcie tysiêcy sztuk z³ota.
+Amulet blokowania czarów, który zapewnia +2 do rzutów obronnych przeciw czarom, za czternaœcie tysiêcy sztuk z³ota.~
+@13 = ~Ach, masz naszyjnik wysadzany kamieniami zios. Mogê go u¿yæ.~
+@14 = ~Masz naszyjnik z nefrytami. Z pewnoœci¹ siê nada.~
+@15 = ~Masz naszyjnik agni mani... doprawdy, œwietna podstawa.~
+@16 = ~Naszyjnik z têczowym obsydianem. Wygl¹da obiecuj¹co...~
+@17 = ~Naszyjnik z muszelkami sprawdzi siê wyœmienicie.~
+@18 = ~Srebrny naszyjnik, powiadasz? Sza³u nie ma, ale wystarczy.~
+@19 = ~Masz z³oty naszyjnik. Idealnie...~
+@20 = ~Masz per³owy naszyjnik... piêkny i u¿yteczny. Niech spojrzê...~
+@21 = ~Naszyjnik z ³zy Laeral... Œwietna robota. Bêdzie cudown¹ podstaw¹...~
+@22 = ~Masz amulet z krwawnikiem. Wyœmienicie.~
+@23 = ~Któryœ wpad³ ci w oko? Oczywiœcie spoœród tych, na które mo¿esz sobie pozwoliæ. Hehehe... czarodzieje zawsze narzekaj¹, ¿e mam zbyt wysokie ceny, lecz z pewnoœci¹ ¿aden z nich nie potrafi wykonaæ ich tak dobrze jak ja.~
+@24 = ~Nie. Mo¿e jeszcze wrócê. Zostañ tutaj.~
+@25 = ~Chcia³bym naszyjnik pocisków.~ ~Chcia³abym naszyjnik pocisków.~
+@26 = ~Myœlê, ¿e amulet z nefrytem by³by najbardziej przydatny.~
+@27 = ~Wpad³ mi w oko amulet zapewniaj¹cy 5% odpornoœci na magiê.~
+@28 = ~Wpad³ mi w oko amulet zapewniaj¹cy 10% odpornoœci na magiê.~
+@29 = ~Potrzebujê amuletu mocy.~
+@30 = ~Amulet ochrony przed trucizn¹ by³by w sam raz.~
+@31 = ~Premia +3 do rzutów przeciw œmierci by³aby przydatna.~
+@32 = ~Premia +5 do rzutów przeciw polimorfii to dobre rozwi¹zanie.~
+@33 = ~Chcê amulet daj¹cy premiê +2 do rzutów przeciw czarom.~
+@34 = ~Przynieœ naszyjnik i pieni¹dze! Zostaniemy najlepszymi przyjació³mi!~
+@35 = ~Niech wiêc tak siê stanie.~
